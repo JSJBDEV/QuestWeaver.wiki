@@ -70,6 +70,7 @@ ___requirements:___ the name of a quest that is required to be completed before 
 
 ___quest category:___ the page/category this quest is in, the first page shown on opening the book is always "intro"
 
-
+## Setup
+so that you can generate you scoreboards and execute other commands on obtaining the quest book, you can also create a file in the save directory called setup.qw this file is simple a list of commands (with no /) that are execute the first time someone picks up a quest book, these can be any command that Minecraft considers valid and is execute with operator permissions.
 
 
