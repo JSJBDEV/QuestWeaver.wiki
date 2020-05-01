@@ -19,9 +19,10 @@ there are 3 different types of line in this file:
 Random strings of text used to make it easier for a maintainer or developer to under stand whats going on, the comment in this file tells you the layout of a quest
 
 ## Connectors
-Connectors are icons that load onto the quest grid but are there for aesthetic reasons you can find a list of ones prebuilt into questweaver here
+Connectors are icons that load onto the quest grid but are there for aesthetic reasons. You can find a list of icons [prebuilt into QuestWeaver here](https://github.com/JSJBDEV/QuestWeaver/wiki/prebuilt-icons)
 
-A connector is set up by starting the line with a "!" followed without spaces by a texture file reference then each component of the connector is separated by a ;; it is arranged
+A connector is set up by starting the line with a "!" followed without spaces by a texture file reference, then each component of the connector is separated by a ;; 
+it is arranged:
 `!icon;;x position;;y position;;required completed quest;;quest category`
 as seen above
 
@@ -34,17 +35,17 @@ ___required completed quest:___ the name of a quest that is required to be compl
 ___quest category:___ the page/category this quest is in, the first page shown on opening the book is always "intro"
 
 ## Quests
-The actual thing you came here for.
+> The actual thing you came here for.
 A quest consists of an Icon on the quest grid that when clicked will:
 1. check to see if the quest conditions have been met
 2. display the quest description/text
 
-A quest, as seen in the comment on the first line is arranged
+A quest, as seen in the comment on the first line is arranged:
 `name;;description;;condition;;arguments;;icon;;hovertext;;xLoc;;yLoc;;requirements;;category`
 
 ___name:___ the name of this quest, it must be unique, don't use spaces, use underscores "_" they will be displayed as spaces
 
-___description:___ a description for this quest, this should include what you actually have to do to complete this quest, in here you can use "§" colour codes to spice up you text, the text wrapping fuction may remove this formatting if its over multiple lines, so you can just write it again. [go here for a formatting code reference](https://minecraft.gamepedia.com/Formatting_codes)
+___description:___ a description for this quest, this should include what you actually have to do to complete this quest, in here you can use "§" colour codes to spice up you text, the text wrapping function may remove this formatting if its over multiple lines, so you can just write it again. [go here for a formatting code reference](https://minecraft.gamepedia.com/Formatting_codes)
 
 ___condition:___ the condition value to check for if this quest is complete, by default there are 4:
 * **has**: check if the player has an amount of an item (args: "item,amount")
