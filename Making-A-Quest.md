@@ -24,13 +24,13 @@ A connector is set up by starting the line with a "!" followed without spaces by
 `!icon;;x position;;y position;;required completed quest;;quest category`
 as seen above
 
-___icon: an identifier reference to a texture location, for example, a diamond would be `minecraft:textures/item/diamond.png`___
+___icon:___ an identifier reference to a texture location, for example, a diamond would be `minecraft:textures/item/diamond.png`
 
-___x and y position: numbers referencing the location of this connector from the top left of the screen, this locations are not exact coordinates, 0;;0 would put it in the first slot and 1;;0 would put it in the next slot horizontally___
+___x and y position:___ numbers referencing the location of this connector from the top left of the screen, this locations are not exact coordinates, 0;;0 would put it in the first slot and 1;;0 would put it in the next slot horizontally
 
-___required completed quest: the name of a quest that is required to be completed before this connector shows up___
+___required completed quest:___ the name of a quest that is required to be completed before this connector shows up, if you want no requirements this should be "nil"
 
-___quest category: the page/category this quest is in, the first page shown on opening the book is always "intro"___
+___quest category:___ the page/category this quest is in, the first page shown on opening the book is always "intro"
 
 ## Quests
 The actual thing you came here for.
@@ -39,7 +39,29 @@ A quest consists of an Icon on the quest grid that when clicked will:
 2. display the quest description/text
 
 A quest, as seen in the comment on the first line is arranged
-`name;;description;;condition;;arguments;;icon;;location;;hovertext;;xLoc;;yLoc;;requirements;;category`
+`name;;description;;condition;;arguments;;icon;;hovertext;;xLoc;;yLoc;;requirements;;category`
+
+___name:___ the name of this quest, it must be unique, don't use spaces, use underscores "_" they will be displayed as spaces
+
+___description:___ a description for this quest, this should include what you actually have to do to complete this quest, in here you can use "§" colour codes to spice up you text, the text wrapping fuction may remove this formatting if its over multiple lines, so you can just write it again. [go here for a formatting code reference](https://minecraft.gamepedia.com/Formatting_codes)
+
+___condition:___ the condition value to check for if this quest is complete, by default there are 4:
+* **has**: check if the player has an amount of an item (args: "item,amount")
+* **take**: same as has, but removes the item from the players inventory (args: "item,amount")
+* **score**: checks to see if a player has a certain scoreboard score, useful for kill counts and other statistics (args:"scorename,scoreamount")
+* **tag**: checks if the player has a certain scoreboard tag (args: "tag")
+
+___arguments:___ the data to do with the condition as seen in the conditions above, if there are 2 data parts you  use a comma "," with no spaces to separate it so `has;;minecraft:diamond,1` uses the "has" condition and checks whether the player has 1 diamond in there inventory
+
+___icon:___ an identifier reference to a texture location, for example, a diamond would be `minecraft:textures/item/diamond.png`
+
+___hovertext:___ that text that shows up when you hover over the quest icon
+
+___x and y position:___ numbers referencing the location of this quest from the top left of the screen, this locations are not exact coordinates, 0;;0 would put it in the first slot and 1;;0 would put it in the next slot horizontally
+
+___requirements:___ the name of a quest that is required to be completed before this quest shows up, if you want no requirements this should be "nil"
+
+___quest category:___ the page/category this quest is in, the first page shown on opening the book is always "intro"
 
 
 
