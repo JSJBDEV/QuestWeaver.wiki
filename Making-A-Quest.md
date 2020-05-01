@@ -9,6 +9,11 @@ second quest;;this is another quest, ive actually bothered to test out the strin
 !questweaver:textures/gui/arrows/right-up.png;;0;;2;;first_quest;;main
 !questweaver:textures/gui/arrows/horizontal.png;;1;;2;;first_quest;;intro
 ```
+In game, after completing first_quest, the screens look like this (_yes this is a mockup_):
+
+![page1intro](https://i.ibb.co/3fW619z/Screenshot-2.jpg)
+
+![page2main](https://i.ibb.co/qsH89t5/Screenshot-1.jpg)
 
 there are 3 different types of line in this file:
 * Comments (denoted by a #)
