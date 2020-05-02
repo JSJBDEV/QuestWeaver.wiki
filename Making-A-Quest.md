@@ -1,5 +1,7 @@
 Making a quest is fairly simple, it revolves around creating a file in your saves directory called "quests.qw" every save will load from this file
 
+[**There is now a GUI based Questline builder, click here!**](http://jsjbdev.github.io/mc/mods/QuestlineBuilder)
+
 An Example file would look like this:
 ```
 #name, description, condition, arguments, icon location, hovertext, xLoc, yLoc, requirements, category
