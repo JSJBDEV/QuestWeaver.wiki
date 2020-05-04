@@ -1,4 +1,4 @@
-Making a quest is fairly simple, it revolves around creating a file in your saves directory called "quests.qw" every save will load from this file
+Making a quest is fairly simple, it revolves around ~creating a file in your saves directory~ called "quests.qw" every save will load from this file [as of 1.0.2 you place your quests.qw and your setup.qw files in config/QuestWeaver/ !]
 
 [**There is now a GUI based Questline builder, click here!**](http://jsjbdev.github.io/mc/mods/QuestlineBuilder) Some things will still need to be done manually at the present moment, so read on as well!
 
